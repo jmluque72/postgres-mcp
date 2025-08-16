@@ -14,7 +14,7 @@ Un servidor MCP (Model Context Protocol) para PostgreSQL que permite a Cursor y 
 
 ## Instalación
 
-1. Clona o descarga este proyecto
+1. Clona o descarga este proyecto.
 2. Instala las dependencias:
 
 ```bash
